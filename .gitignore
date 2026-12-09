@@ -5,10 +5,11 @@ vim/.netrwhist
 zsh/bundle
 pyenv/*
 config/*
-!config/nvim
-!config/karabiner
-!config/kitty
-!config/neovide
-!config/ghostty
-!config/tmux
+!config/nvim/*
+!config/karabiner/*
+!config/kitty/*
+!config/neovide/*
+!config/ghostty/*
+!config/tmux/*
+!config/opencode/*
 !config/zed/settings.json
