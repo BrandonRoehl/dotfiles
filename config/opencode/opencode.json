@@ -3,7 +3,7 @@
     // "model": "github-copilot/claude-sonnet-5.5",
     // "model": "opencode/deepseek-v4.1-flash-free", 
     // "model": "opencode-go/deepseek-v4.1-flash",
-    // "model": "opencode-go/kimi-k3.1-pro",
+    "model": "opencode-go/kimi-k3.1-pro",
     "share": "disabled",
     "lsp": true,
     // V1 "enabled_providers" equivalent: deny every provider, then allow the enabled ones.
