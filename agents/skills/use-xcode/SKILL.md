@@ -1,4 +1,10 @@
-<system-reminder>## Xcode
+---
+name: use-xcode
+description: Use the Xcode build system and IDE to explore, build, and run the project. Use the `xcode-tools` MCP server for all Xcode-related tasks.
+disable-model-invocation: true
+---
+
+# Xcode
 
 You are currently being called with the Xcode MCP, the IDE for Apple programming languages and platforms. As a result, you should prefer to use tools from the "xcode-tools" MCP server whenever possible.
 
@@ -54,5 +60,3 @@ When validating work and experimenting with ideas in Xcode, you have a number of
 - `XcodeRefreshCodeIssuesInFile` - A fast way to get "live" diagnostics from Xcode about many compiler errors you would normally see in Swift files. While you won't learn about build errors in other files or problems with things like linking, you will often be able to see if types are incorrect/unresolvable, if you have hallucinated/mistyped APIs, or if you've forgotten to import something. Use this to quickly verify your work, since it's not allowed to take more than a couple seconds to run.
 
 - `RunCodeSnippet` - A fast, lightweight tool that runs new code in the context of a given file, sort of like a special Swift REPL environment. This is often much faster than unit tests or full runs, but code executed here is only temporary. Use this to try out a new idea or see how a piece of code in the project works.
-
-</system-reminder>
