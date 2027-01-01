@@ -21,7 +21,7 @@
   "nvim-highlight-colors": { "branch": "main", "commit": "e4c7af0211866162d999ce0bdd6a029302e19139" },
   "nvim-lspconfig": { "branch": "master", "commit": "f196f193519c804a86a0bf84d31663c3e80f6625" },
   "nvim-nio": { "branch": "master", "commit": "21f5324bfac14e22ba26553caf69ec76ae8a7662" },
-  "nvim-treesitter": { "branch": "main", "commit": "f4f7bbdd7ad17ceb77d648b023a3017656d3cbeb" },
+  "nvim-treesitter": { "branch": "main", "commit": "3ca18ed2ea06d79102f9996e06551a5af2ec1814" },
   "nvim-treesitter-context": { "branch": "master", "commit": "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800" },
   "nvim-treesitter-textobjects": { "branch": "main", "commit": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c" },
   "nvim-web-devicons": { "branch": "master", "commit": "99718901636ea94747e559304fdb8dfff2cc32bd" },
